@@ -1,19 +1,5 @@
 [
  {
-  "id": "801273da5b",
-  "title": "The Hatters - 10 лет. Большие Шоу",
-  "start": "2026-11-28",
-  "end": "2026-11-28",
-  "venue": "ВТБ Арена",
-  "km": 4.0,
-  "base_weight": 3,
-  "weight": 3.0,
-  "category": "концерт/шоу",
-  "source": "concertinfo",
-  "url": "https://concertinfo.ru/gig/37106/",
-  "detail": "ВТБ Арена"
- },
- {
   "id": "94b701b01a",
   "title": "Пикник",
   "start": "2026-12-19",
