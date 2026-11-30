@@ -1,19 +1,5 @@
 [
  {
-  "id": "e0ca908611",
-  "title": "Мода в спорте 4.0",
-  "start": "2026-11-28",
-  "end": "2026-11-29",
-  "venue": "ВДНХ",
-  "km": 7.1,
-  "base_weight": 2,
-  "weight": 2.0,
-  "category": "выставка/форум",
-  "source": "vdnh_expo",
-  "url": "https://expo.vdnh.ru/events/37",
-  "detail": "ВДНХ ЭКСПО"
- },
- {
   "id": "a4f4f1f276",
   "title": "Международная выставка качественных строительных материалов QUBE-EXPO (КЬЮБ ЭКСПО)",
   "start": "2026-12-01",
@@ -109,6 +95,20 @@
   "category": "выставка/форум",
   "source": "vdnh_expo",
   "url": "https://expo.vdnh.ru/events/45",
+  "detail": "ВДНХ ЭКСПО"
+ },
+ {
+  "id": "2ba363bbf7",
+  "title": "Международная специализированная выставка реабилитационных технологий ИНТЕГРАЦИЯ",
+  "start": "2027-04-20",
+  "end": "2027-04-22",
+  "venue": "ВДНХ",
+  "km": 7.1,
+  "base_weight": 2,
+  "weight": 2.0,
+  "category": "выставка/форум",
+  "source": "vdnh_expo",
+  "url": "https://expo.vdnh.ru/events/42",
   "detail": "ВДНХ ЭКСПО"
  }
 ]

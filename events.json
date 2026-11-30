@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:03",
+ "generated_at": "2026-11-30T07:26",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -17,7 +17,7 @@
   },
   "concertinfo": {
    "ok": true,
-   "count": 21
+   "count": 20
   },
   "vdnh_expo": {
    "ok": true,
@@ -42,34 +42,6 @@
   }
  },
  "events": [
-  {
-   "id": "e0ca908611",
-   "title": "Мода в спорте 4.0",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "venue": "ВДНХ",
-   "km": 7.1,
-   "base_weight": 2,
-   "weight": 2.0,
-   "category": "выставка/форум",
-   "source": "vdnh_expo",
-   "url": "https://expo.vdnh.ru/events/37",
-   "detail": "ВДНХ ЭКСПО"
-  },
-  {
-   "id": "74ffe44742",
-   "title": "Radio Queen. Шоу Богемская рапсодия",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "venue": "Государственный Кремлёвский дворец",
-   "km": 1.7,
-   "base_weight": 1,
-   "weight": 1.5,
-   "category": "концерт/шоу",
-   "source": "concertinfo",
-   "url": "https://concertinfo.ru/gig/40204/",
-   "detail": "Государственный Кремлёвский дворец"
-  },
   {
    "id": "b5f02b3af1",
    "title": "Woodex",
@@ -1388,6 +1360,20 @@
    "detail": "VK Stadium"
   },
   {
+   "id": "2ba363bbf7",
+   "title": "Международная специализированная выставка реабилитационных технологий ИНТЕГРАЦИЯ",
+   "start": "2027-04-20",
+   "end": "2027-04-22",
+   "venue": "ВДНХ",
+   "km": 7.1,
+   "base_weight": 2,
+   "weight": 2.0,
+   "category": "выставка/форум",
+   "source": "vdnh_expo",
+   "url": "https://expo.vdnh.ru/events/42",
+   "detail": "ВДНХ ЭКСПО"
+  },
+  {
    "id": "22059c7aa5",
    "title": "Аналитика Экспо",
    "start": "2027-04-21",
@@ -2357,17 +2343,24 @@
    "url": "",
    "detail": "",
    "per_day": true
+  },
+  {
+   "id": "33b36dfdda",
+   "title": "Государственный праздник",
+   "start": "2028-01-04",
+   "end": "2028-01-04",
+   "venue": "",
+   "km": null,
+   "base_weight": 3,
+   "weight": 3.0,
+   "category": "праздник",
+   "source": "holidays",
+   "url": "",
+   "detail": "",
+   "per_day": true
   }
  ],
  "days": {
-  "2026-11-29": {
-   "score": 3.1,
-   "events": [
-    "e0ca908611",
-    "74ffe44742"
-   ],
-   "level": "low"
-  },
   "2026-11-30": {
    "score": 2.9,
    "events": [
@@ -3262,17 +3255,26 @@
    ],
    "level": "low"
   },
-  "2027-04-20": {
-   "score": 2.0,
+  "2027-04-19": {
+   "score": 1.4,
    "events": [
-    "22059c7aa5",
-    "1daffde82d"
+    "2ba363bbf7"
    ],
    "level": "low"
   },
-  "2027-04-21": {
-   "score": 4.9,
+  "2027-04-20": {
+   "score": 4.0,
    "events": [
+    "2ba363bbf7",
+    "22059c7aa5",
+    "1daffde82d"
+   ],
+   "level": "medium"
+  },
+  "2027-04-21": {
+   "score": 6.9,
+   "events": [
+    "2ba363bbf7",
     "22059c7aa5",
     "1daffde82d",
     "2750259fda"
@@ -3280,8 +3282,9 @@
    "level": "medium"
   },
   "2027-04-22": {
-   "score": 5.8,
+   "score": 6.4,
    "events": [
+    "2ba363bbf7",
     "22059c7aa5",
     "1daffde82d",
     "2750259fda"
@@ -4196,6 +4199,14 @@
    "events": [
     "b8e98169e6",
     "9b1a2e275f"
+   ],
+   "level": "medium"
+  },
+  "2028-01-04": {
+   "score": 5.0,
+   "events": [
+    "b8e98169e6",
+    "33b36dfdda"
    ],
    "level": "medium"
   }
