@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T07:26",
+ "generated_at": "2026-12-01T08:12",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -20,8 +20,10 @@
    "count": 20
   },
   "vdnh_expo": {
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "count": 8,
+   "error": "официальный сайт и резервный каталог ВДНХ ЭКСПО недоступны",
+   "from_cache": true
   },
   "timiryazev": {
    "ok": true,
@@ -33,7 +35,7 @@
   },
   "holidays": {
    "ok": true,
-   "count": 15,
+   "count": 16,
    "note": "официальный календарь недоступен, взяты базовые праздники и поправки из config.json"
   },
   "manual": {
@@ -2358,17 +2360,24 @@
    "url": "",
    "detail": "",
    "per_day": true
+  },
+  {
+   "id": "686daaf90d",
+   "title": "Государственный праздник",
+   "start": "2028-01-05",
+   "end": "2028-01-05",
+   "venue": "",
+   "km": null,
+   "base_weight": 3,
+   "weight": 3.0,
+   "category": "праздник",
+   "source": "holidays",
+   "url": "",
+   "detail": "",
+   "per_day": true
   }
  ],
  "days": {
-  "2026-11-30": {
-   "score": 2.9,
-   "events": [
-    "b5f02b3af1",
-    "a4f4f1f276"
-   ],
-   "level": "low"
-  },
   "2026-12-01": {
    "score": 4.1,
    "events": [
@@ -4207,6 +4216,14 @@
    "events": [
     "b8e98169e6",
     "33b36dfdda"
+   ],
+   "level": "medium"
+  },
+  "2028-01-05": {
+   "score": 5.0,
+   "events": [
+    "b8e98169e6",
+    "686daaf90d"
    ],
    "level": "medium"
   }
