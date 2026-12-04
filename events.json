@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:13",
+ "generated_at": "2026-12-04T07:12",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -20,8 +20,10 @@
    "count": 20
   },
   "vdnh_expo": {
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "count": 8,
+   "error": "официальный сайт и резервный каталог ВДНХ ЭКСПО недоступны",
+   "from_cache": true
   },
   "timiryazev": {
    "ok": true,
@@ -33,7 +35,7 @@
   },
   "holidays": {
    "ok": true,
-   "count": 17,
+   "count": 19,
    "note": "официальный календарь недоступен, взяты базовые праздники и поправки из config.json"
   },
   "manual": {
@@ -42,20 +44,6 @@
   }
  },
  "events": [
-  {
-   "id": "a4f4f1f276",
-   "title": "Международная выставка качественных строительных материалов QUBE-EXPO (КЬЮБ ЭКСПО)",
-   "start": "2026-12-01",
-   "end": "2026-12-03",
-   "venue": "ВДНХ",
-   "km": 7.1,
-   "base_weight": 2,
-   "weight": 2.0,
-   "category": "выставка/форум",
-   "source": "vdnh_expo",
-   "url": "https://expo.vdnh.ru/events/36",
-   "detail": "ВДНХ ЭКСПО"
-  },
   {
    "id": "4d154f32e5",
    "title": "Comic Con Игромир",
@@ -2374,25 +2362,39 @@
    "url": "",
    "detail": "",
    "per_day": true
+  },
+  {
+   "id": "bbd0e35209",
+   "title": "Государственный праздник",
+   "start": "2028-01-07",
+   "end": "2028-01-07",
+   "venue": "",
+   "km": null,
+   "base_weight": 3,
+   "weight": 3.0,
+   "category": "праздник",
+   "source": "holidays",
+   "url": "",
+   "detail": "",
+   "per_day": true
+  },
+  {
+   "id": "83240ba745",
+   "title": "Государственный праздник",
+   "start": "2028-01-08",
+   "end": "2028-01-08",
+   "venue": "",
+   "km": null,
+   "base_weight": 3,
+   "weight": 3.0,
+   "category": "праздник",
+   "source": "holidays",
+   "url": "",
+   "detail": "",
+   "per_day": true
   }
  ],
  "days": {
-  "2026-12-02": {
-   "score": 4.1,
-   "events": [
-    "a4f4f1f276",
-    "4d154f32e5"
-   ],
-   "level": "medium"
-  },
-  "2026-12-03": {
-   "score": 3.6,
-   "events": [
-    "a4f4f1f276",
-    "4d154f32e5"
-   ],
-   "level": "low"
-  },
   "2026-12-04": {
    "score": 3.0,
    "events": [
@@ -4220,6 +4222,22 @@
    "events": [
     "b8e98169e6",
     "de0e7a8753"
+   ],
+   "level": "medium"
+  },
+  "2028-01-07": {
+   "score": 5.0,
+   "events": [
+    "b8e98169e6",
+    "bbd0e35209"
+   ],
+   "level": "medium"
+  },
+  "2028-01-08": {
+   "score": 5.0,
+   "events": [
+    "b8e98169e6",
+    "83240ba745"
    ],
    "level": "medium"
   }
