@@ -28,20 +28,6 @@
   "detail": "ВТБ Арена"
  },
  {
-  "id": "7a3f1ea6b9",
-  "title": "Гарик Сукачёв",
-  "start": "2026-12-05",
-  "end": "2026-12-05",
-  "venue": "Live Арена",
-  "km": null,
-  "base_weight": 3,
-  "weight": 3.0,
-  "category": "концерт/шоу",
-  "source": "concertinfo",
-  "url": "https://concertinfo.ru/gig/38169/",
-  "detail": "Live Арена"
- },
- {
   "id": "c4f9ce4783",
   "title": "Алиса",
   "start": "2026-12-25",
@@ -152,20 +138,6 @@
   "source": "concertinfo",
   "url": "https://concertinfo.ru/gig/40604/",
   "detail": "Лукойл Арена"
- },
- {
-  "id": "02d9afda63",
-  "title": "Сектор газа. 30 лет альбому Газовая атака",
-  "start": "2026-12-05",
-  "end": "2026-12-05",
-  "venue": "VK Stadium",
-  "km": 7.3,
-  "base_weight": 2,
-  "weight": 2.0,
-  "category": "концерт/шоу",
-  "source": "concertinfo",
-  "url": "https://concertinfo.ru/gig/37897/",
-  "detail": "VK Stadium"
  },
  {
   "id": "527a23bc6b",

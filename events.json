@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:52",
+ "generated_at": "2026-12-06T14:48",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -17,7 +17,7 @@
   },
   "concertinfo": {
    "ok": true,
-   "count": 20
+   "count": 18
   },
   "vdnh_expo": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "holidays": {
    "ok": true,
-   "count": 19,
+   "count": 18,
    "note": "официальный календарь недоступен, взяты базовые праздники и поправки из config.json"
   },
   "manual": {
@@ -55,48 +55,6 @@
    "source": "timiryazev",
    "url": "https://texpo.ru/expo/dekabr-2026/comic-con-igromir-26/",
    "detail": "Тимирязев Центр"
-  },
-  {
-   "id": "4fbfb69fe0",
-   "title": "Премия «Золотой граммофон»",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "venue": "ВТБ Арена",
-   "km": 4.0,
-   "base_weight": 4.0,
-   "weight": 4.0,
-   "category": "концерт/шоу",
-   "source": "manual",
-   "url": "https://www.kp.ru/afisha/msk/mesta/stadiony/vtb-arena-park/",
-   "detail": "Стадион"
-  },
-  {
-   "id": "7a3f1ea6b9",
-   "title": "Гарик Сукачёв",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "venue": "Live Арена",
-   "km": null,
-   "base_weight": 3,
-   "weight": 3.0,
-   "category": "концерт/шоу",
-   "source": "concertinfo",
-   "url": "https://concertinfo.ru/gig/38169/",
-   "detail": "Live Арена"
-  },
-  {
-   "id": "02d9afda63",
-   "title": "Сектор газа. 30 лет альбому Газовая атака",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "venue": "VK Stadium",
-   "km": 7.3,
-   "base_weight": 2,
-   "weight": 2.0,
-   "category": "концерт/шоу",
-   "source": "concertinfo",
-   "url": "https://concertinfo.ru/gig/37897/",
-   "detail": "VK Stadium"
   },
   {
    "id": "50c7c955fc",
@@ -2407,16 +2365,6 @@
   }
  ],
  "days": {
-  "2026-12-05": {
-   "score": 13.0,
-   "events": [
-    "4d154f32e5",
-    "4fbfb69fe0",
-    "7a3f1ea6b9",
-    "02d9afda63"
-   ],
-   "level": "high"
-  },
   "2026-12-06": {
    "score": 7.8,
    "events": [
