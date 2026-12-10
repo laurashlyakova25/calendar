@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:32",
+ "generated_at": "2026-12-10T21:03",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -25,7 +25,7 @@
   },
   "timiryazev": {
    "ok": true,
-   "count": 20
+   "count": 23
   },
   "expocentr": {
    "ok": true,
@@ -322,6 +322,34 @@
    "source": "crocus_expo",
    "url": "https://aquaflame-expo.ru",
    "detail": "31-я международная выставка бытового и промышленного оборудования для отопления, водоснабжения, инженерно-сантехнических систем, бассейнов, саун и спа · залов: 3"
+  },
+  {
+   "id": "17f3c4e31d",
+   "title": "Охота и рыболовство на Руси",
+   "start": "2027-02-04",
+   "end": "2027-02-07",
+   "venue": "Тимирязев Центр",
+   "km": 8.3,
+   "base_weight": 3,
+   "weight": 3.0,
+   "category": "выставка/форум",
+   "source": "timiryazev",
+   "url": "https://texpo.ru/expo/fevral-2027/okhota-i-rybolovstvo-na-rusi2027/",
+   "detail": "Тимирязев Центр"
+  },
+  {
+   "id": "0c9dc2324b",
+   "title": "На дрожжах",
+   "start": "2027-02-04",
+   "end": "2027-02-07",
+   "venue": "Тимирязев Центр",
+   "km": 8.3,
+   "base_weight": 3,
+   "weight": 3.0,
+   "category": "выставка/форум",
+   "source": "timiryazev",
+   "url": "https://texpo.ru/expo/fevral-2027/na-drozhzhakh2027/",
+   "detail": "Тимирязев Центр"
   },
   {
    "id": "970a642282",
@@ -1010,6 +1038,20 @@
    "detail": "Тимирязев Центр"
   },
   {
+   "id": "8e5df04488",
+   "title": "Профгарден",
+   "start": "2027-03-30",
+   "end": "2027-04-01",
+   "venue": "Тимирязев Центр",
+   "km": 8.3,
+   "base_weight": 3,
+   "weight": 3.0,
+   "category": "выставка/форум",
+   "source": "timiryazev",
+   "url": "https://texpo.ru/expo/mart-2027/profgarden2027/",
+   "detail": "Тимирязев Центр"
+  },
+  {
    "id": "0caf095914",
    "title": "Шоу. Симфонические рок-хиты. Крылья грифона: Concord Orchestra",
    "start": "2027-04-02",
@@ -1192,20 +1234,6 @@
    "detail": "Тимирязев Центр"
   },
   {
-   "id": "75da358519",
-   "title": "НУТРИКОН",
-   "start": "2027-04-14",
-   "end": "2027-04-15",
-   "venue": "Тимирязев Центр",
-   "km": 8.3,
-   "base_weight": 3,
-   "weight": 3.0,
-   "category": "выставка/форум",
-   "source": "timiryazev",
-   "url": "https://texpo.ru/expo/aprel-2027/nutrikon/",
-   "detail": "Тимирязев Центр"
-  },
-  {
    "id": "defe5b8991",
    "title": "Выставка Vodexpo 2027",
    "start": "2027-04-14",
@@ -1246,6 +1274,20 @@
    "source": "concertinfo",
    "url": "https://concertinfo.ru/gig/40946/",
    "detail": "VK Stadium"
+  },
+  {
+   "id": "a0a084298f",
+   "title": "НУТРИКОН",
+   "start": "2027-04-19",
+   "end": "2027-04-20",
+   "venue": "Тимирязев Центр",
+   "km": 8.3,
+   "base_weight": 3,
+   "weight": 3.0,
+   "category": "выставка/форум",
+   "source": "timiryazev",
+   "url": "https://texpo.ru/expo/aprel-2027/nutrikon/",
+   "detail": "Тимирязев Центр"
   },
   {
    "id": "2ba363bbf7",
@@ -2323,14 +2365,6 @@
   }
  ],
  "days": {
-  "2026-12-09": {
-   "score": 3.6,
-   "events": [
-    "054020982a",
-    "de9a3314c3"
-   ],
-   "level": "low"
-  },
   "2026-12-10": {
    "score": 2.7,
    "events": [
@@ -2546,18 +2580,46 @@
    "level": "medium"
   },
   "2027-02-03": {
-   "score": 5.6,
+   "score": 9.8,
    "events": [
     "32fa595166",
-    "5946aca70a"
+    "5946aca70a",
+    "17f3c4e31d",
+    "0c9dc2324b"
+   ],
+   "level": "high"
+  },
+  "2027-02-04": {
+   "score": 7.7,
+   "events": [
+    "32fa595166",
+    "5946aca70a",
+    "17f3c4e31d",
+    "0c9dc2324b"
    ],
    "level": "medium"
   },
-  "2027-02-04": {
-   "score": 1.7,
+  "2027-02-05": {
+   "score": 6.0,
    "events": [
-    "32fa595166",
-    "5946aca70a"
+    "17f3c4e31d",
+    "0c9dc2324b"
+   ],
+   "level": "medium"
+  },
+  "2027-02-06": {
+   "score": 6.0,
+   "events": [
+    "17f3c4e31d",
+    "0c9dc2324b"
+   ],
+   "level": "medium"
+  },
+  "2027-02-07": {
+   "score": 1.8,
+   "events": [
+    "17f3c4e31d",
+    "0c9dc2324b"
    ],
    "level": "low"
   },
@@ -2955,42 +3017,46 @@
    "level": "low"
   },
   "2027-03-29": {
-   "score": 9.7,
+   "score": 11.8,
    "events": [
     "ed7bee4312",
     "8518041fbc",
     "5569795946",
-    "4b29dae8f2"
+    "4b29dae8f2",
+    "8e5df04488"
    ],
    "level": "high"
   },
   "2027-03-30": {
-   "score": 13.9,
+   "score": 16.9,
    "events": [
     "ed7bee4312",
     "8518041fbc",
     "5569795946",
-    "4b29dae8f2"
+    "4b29dae8f2",
+    "8e5df04488"
    ],
    "level": "high"
   },
   "2027-03-31": {
-   "score": 13.9,
+   "score": 16.9,
    "events": [
     "ed7bee4312",
     "8518041fbc",
     "5569795946",
-    "4b29dae8f2"
+    "4b29dae8f2",
+    "8e5df04488"
    ],
    "level": "high"
   },
   "2027-04-01": {
-   "score": 7.6,
+   "score": 8.5,
    "events": [
     "ed7bee4312",
     "8518041fbc",
     "5569795946",
-    "4b29dae8f2"
+    "4b29dae8f2",
+    "8e5df04488"
    ],
    "level": "medium"
   },
@@ -3066,7 +3132,7 @@
    "level": "high"
   },
   "2027-04-13": {
-   "score": 18.2,
+   "score": 16.1,
    "events": [
     "601c9ca109",
     "2e0d43b458",
@@ -3077,13 +3143,12 @@
     "4396f87a66",
     "d892a8ca90",
     "470c361f31",
-    "75da358519",
     "defe5b8991"
    ],
    "level": "high"
   },
   "2027-04-14": {
-   "score": 19.6,
+   "score": 16.6,
    "events": [
     "601c9ca109",
     "2e0d43b458",
@@ -3094,13 +3159,12 @@
     "4396f87a66",
     "d892a8ca90",
     "470c361f31",
-    "75da358519",
     "defe5b8991"
    ],
    "level": "high"
   },
   "2027-04-15": {
-   "score": 9.3,
+   "score": 8.4,
    "events": [
     "601c9ca109",
     "2e0d43b458",
@@ -3110,10 +3174,9 @@
     "4396f87a66",
     "d892a8ca90",
     "470c361f31",
-    "75da358519",
     "defe5b8991"
    ],
-   "level": "high"
+   "level": "medium"
   },
   "2027-04-16": {
    "score": 1.5,
@@ -3131,22 +3194,25 @@
    "level": "low"
   },
   "2027-04-18": {
-   "score": 2.0,
+   "score": 4.1,
    "events": [
-    "ac6d1c1866"
+    "ac6d1c1866",
+    "a0a084298f"
    ],
-   "level": "low"
+   "level": "medium"
   },
   "2027-04-19": {
-   "score": 1.4,
+   "score": 4.4,
    "events": [
+    "a0a084298f",
     "2ba363bbf7"
    ],
-   "level": "low"
+   "level": "medium"
   },
   "2027-04-20": {
-   "score": 4.0,
+   "score": 4.9,
    "events": [
+    "a0a084298f",
     "2ba363bbf7",
     "22059c7aa5",
     "1daffde82d"

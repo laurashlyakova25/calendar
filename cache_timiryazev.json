@@ -14,6 +14,34 @@
   "detail": "Тимирязев Центр"
  },
  {
+  "id": "17f3c4e31d",
+  "title": "Охота и рыболовство на Руси",
+  "start": "2027-02-04",
+  "end": "2027-02-07",
+  "venue": "Тимирязев Центр",
+  "km": 8.3,
+  "base_weight": 3,
+  "weight": 3.0,
+  "category": "выставка/форум",
+  "source": "timiryazev",
+  "url": "https://texpo.ru/expo/fevral-2027/okhota-i-rybolovstvo-na-rusi2027/",
+  "detail": "Тимирязев Центр"
+ },
+ {
+  "id": "0c9dc2324b",
+  "title": "На дрожжах",
+  "start": "2027-02-04",
+  "end": "2027-02-07",
+  "venue": "Тимирязев Центр",
+  "km": 8.3,
+  "base_weight": 3,
+  "weight": 3.0,
+  "category": "выставка/форум",
+  "source": "timiryazev",
+  "url": "https://texpo.ru/expo/fevral-2027/na-drozhzhakh2027/",
+  "detail": "Тимирязев Центр"
+ },
+ {
   "id": "c991d7d8b7",
   "title": "CJF – Детская мода-2027. Весна",
   "start": "2027-02-16",
@@ -196,6 +224,20 @@
   "detail": "Тимирязев Центр"
  },
  {
+  "id": "8e5df04488",
+  "title": "Профгарден",
+  "start": "2027-03-30",
+  "end": "2027-04-01",
+  "venue": "Тимирязев Центр",
+  "km": 8.3,
+  "base_weight": 3,
+  "weight": 3.0,
+  "category": "выставка/форум",
+  "source": "timiryazev",
+  "url": "https://texpo.ru/expo/mart-2027/profgarden2027/",
+  "detail": "Тимирязев Центр"
+ },
+ {
   "id": "228e7660a5",
   "title": "Связь",
   "start": "2027-04-06",
@@ -238,6 +280,20 @@
   "detail": "Тимирязев Центр"
  },
  {
+  "id": "a0a084298f",
+  "title": "НУТРИКОН",
+  "start": "2027-04-19",
+  "end": "2027-04-20",
+  "venue": "Тимирязев Центр",
+  "km": 8.3,
+  "base_weight": 3,
+  "weight": 3.0,
+  "category": "выставка/форум",
+  "source": "timiryazev",
+  "url": "https://texpo.ru/expo/aprel-2027/nutrikon/",
+  "detail": "Тимирязев Центр"
+ },
+ {
   "id": "2750259fda",
   "title": "ParkSeason Expo",
   "start": "2027-04-22",
@@ -263,20 +319,6 @@
   "category": "выставка/форум",
   "source": "timiryazev",
   "url": "https://texpo.ru/expo/aprel-2027/spto-krany-/",
-  "detail": "Тимирязев Центр"
- },
- {
-  "id": "75da358519",
-  "title": "НУТРИКОН",
-  "start": "2027-04-14",
-  "end": "2027-04-15",
-  "venue": "Тимирязев Центр",
-  "km": 8.3,
-  "base_weight": 3,
-  "weight": 3.0,
-  "category": "выставка/форум",
-  "source": "timiryazev",
-  "url": "https://texpo.ru/expo/aprel-2027/nutrikon/",
   "detail": "Тимирязев Центр"
  }
 ]
