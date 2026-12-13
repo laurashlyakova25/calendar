@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T21:02",
+ "generated_at": "2026-12-13T20:34",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -12,16 +12,20 @@
  },
  "sources": {
   "crocus_expo": {
-   "ok": true,
-   "count": 91
+   "ok": false,
+   "count": 91,
+   "error": "Крокус Экспо за 2026 год не загрузился: The read operation timed out; резервная афиша не дала событий",
+   "from_cache": true
   },
   "concertinfo": {
    "ok": true,
    "count": 17
   },
   "vdnh_expo": {
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "count": 8,
+   "error": "официальный сайт и резервный каталог ВДНХ ЭКСПО недоступны",
+   "from_cache": true
   },
   "timiryazev": {
    "ok": true,
@@ -33,7 +37,7 @@
   },
   "holidays": {
    "ok": true,
-   "count": 19,
+   "count": 18,
    "note": "официальный календарь недоступен, взяты базовые праздники и поправки из config.json"
   },
   "manual": {
@@ -2337,13 +2341,6 @@
   }
  ],
  "days": {
-  "2026-12-12": {
-   "score": 3.0,
-   "events": [
-    "0d64909980"
-   ],
-   "level": "low"
-  },
   "2026-12-13": {
    "score": 1.6,
    "events": [
