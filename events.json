@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T20:34",
+ "generated_at": "2026-12-14T22:10",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -14,12 +14,14 @@
   "crocus_expo": {
    "ok": false,
    "count": 91,
-   "error": "Крокус Экспо за 2026 год не загрузился: The read operation timed out; резервная афиша не дала событий",
+   "error": "Крокус Экспо за 2026 год не загрузился: <urlopen error timed out>; резервная афиша не дала событий",
    "from_cache": true
   },
   "concertinfo": {
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "count": 17,
+   "error": "concertinfo.ru не ответил",
+   "from_cache": true
   },
   "vdnh_expo": {
    "ok": false,
@@ -28,8 +30,10 @@
    "from_cache": true
   },
   "timiryazev": {
-   "ok": true,
-   "count": 23
+   "ok": false,
+   "count": 23,
+   "error": "<urlopen error timed out>",
+   "from_cache": true
   },
   "expocentr": {
    "ok": true,
@@ -37,7 +41,7 @@
   },
   "holidays": {
    "ok": true,
-   "count": 18,
+   "count": 17,
    "note": "официальный календарь недоступен, взяты базовые праздники и поправки из config.json"
   },
   "manual": {
@@ -46,20 +50,6 @@
   }
  },
  "events": [
-  {
-   "id": "0d64909980",
-   "title": "SARYCHEV POWER EXPO",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "venue": "ВДНХ",
-   "km": 7.1,
-   "base_weight": 2,
-   "weight": 2.0,
-   "category": "выставка/форум",
-   "source": "vdnh_expo",
-   "url": "https://expo.vdnh.ru/events/34",
-   "detail": "ВДНХ ЭКСПО"
-  },
   {
    "id": "ab1a0cefb1",
    "title": "Ладья. Зимняя сказка-2026",
@@ -2341,13 +2331,6 @@
   }
  ],
  "days": {
-  "2026-12-13": {
-   "score": 1.6,
-   "events": [
-    "0d64909980"
-   ],
-   "level": "low"
-  },
   "2026-12-15": {
    "score": 2.1,
    "events": [
