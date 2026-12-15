@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:10",
+ "generated_at": "2026-12-16T01:59",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -12,28 +12,20 @@
  },
  "sources": {
   "crocus_expo": {
-   "ok": false,
-   "count": 91,
-   "error": "Крокус Экспо за 2026 год не загрузился: <urlopen error timed out>; резервная афиша не дала событий",
-   "from_cache": true
+   "ok": true,
+   "count": 91
   },
   "concertinfo": {
-   "ok": false,
-   "count": 17,
-   "error": "concertinfo.ru не ответил",
-   "from_cache": true
+   "ok": true,
+   "count": 17
   },
   "vdnh_expo": {
-   "ok": false,
-   "count": 8,
-   "error": "официальный сайт и резервный каталог ВДНХ ЭКСПО недоступны",
-   "from_cache": true
+   "ok": true,
+   "count": 8
   },
   "timiryazev": {
-   "ok": false,
-   "count": 23,
-   "error": "<urlopen error timed out>",
-   "from_cache": true
+   "ok": true,
+   "count": 24
   },
   "expocentr": {
    "ok": true,
@@ -612,8 +604,8 @@
    "detail": "VK Stadium"
   },
   {
-   "id": "598e302d2c",
-   "title": "«Интерлакокраска»",
+   "id": "38f51d2687",
+   "title": "ИНТЕРЛАКОКРАСКА",
    "start": "2027-03-15",
    "end": "2027-03-18",
    "venue": "Тимирязев Центр",
@@ -621,9 +613,9 @@
    "base_weight": 3,
    "weight": 3.0,
    "category": "выставка/форум",
-   "source": "expocentr",
-   "url": "https://docs.expocentr.ru/common/img/uploaded/docs/2027/rus/Expocentre_Calendar_2027_rus.pdf",
-   "detail": "Календарь АО «Экспоцентр» · Тимирязев Центр"
+   "source": "timiryazev",
+   "url": "https://texpo.ru/expo/mart-2027/interlakokraska-/",
+   "detail": "Тимирязев Центр"
   },
   {
    "id": "3db150ce06",
@@ -1449,6 +1441,20 @@
    "category": "выставка/форум",
    "source": "vdnh_expo",
    "url": "https://expo.vdnh.ru/events/38",
+   "detail": "ВДНХ ЭКСПО"
+  },
+  {
+   "id": "b348a87fbf",
+   "title": "13-я Международная выставка лифтов и подъемного оборудования «Russian Elevator week 2027»",
+   "start": "2027-06-07",
+   "end": "2027-06-09",
+   "venue": "ВДНХ",
+   "km": 7.1,
+   "base_weight": 2,
+   "weight": 2.0,
+   "category": "выставка/форум",
+   "source": "vdnh_expo",
+   "url": "https://expo.vdnh.ru/events/32",
    "detail": "ВДНХ ЭКСПО"
   },
   {
@@ -2331,13 +2337,6 @@
   }
  ],
  "days": {
-  "2026-12-15": {
-   "score": 2.1,
-   "events": [
-    "ab1a0cefb1"
-   ],
-   "level": "low"
-  },
   "2026-12-16": {
    "score": 3.0,
    "events": [
@@ -2785,14 +2784,14 @@
   "2027-03-14": {
    "score": 2.1,
    "events": [
-    "598e302d2c"
+    "38f51d2687"
    ],
    "level": "low"
   },
   "2027-03-15": {
    "score": 18.2,
    "events": [
-    "598e302d2c",
+    "38f51d2687",
     "3db150ce06",
     "d5070b1797",
     "6aea3d9c9c",
@@ -2811,7 +2810,7 @@
   "2027-03-16": {
    "score": 26.1,
    "events": [
-    "598e302d2c",
+    "38f51d2687",
     "3db150ce06",
     "d5070b1797",
     "6aea3d9c9c",
@@ -2831,7 +2830,7 @@
   "2027-03-17": {
    "score": 26.7,
    "events": [
-    "598e302d2c",
+    "38f51d2687",
     "3db150ce06",
     "d5070b1797",
     "6aea3d9c9c",
@@ -2851,7 +2850,7 @@
   "2027-03-18": {
    "score": 9.4,
    "events": [
-    "598e302d2c",
+    "38f51d2687",
     "3db150ce06",
     "d5070b1797",
     "6aea3d9c9c",
@@ -3330,23 +3329,33 @@
    ],
    "level": "low"
   },
-  "2027-06-07": {
-   "score": 1.5,
+  "2027-06-06": {
+   "score": 1.4,
    "events": [
+    "b348a87fbf"
+   ],
+   "level": "low"
+  },
+  "2027-06-07": {
+   "score": 3.5,
+   "events": [
+    "b348a87fbf",
     "1ab971b9cb"
    ],
    "level": "low"
   },
   "2027-06-08": {
-   "score": 2.1,
+   "score": 4.1,
    "events": [
+    "b348a87fbf",
     "1ab971b9cb"
    ],
-   "level": "low"
+   "level": "medium"
   },
   "2027-06-09": {
-   "score": 2.1,
+   "score": 2.7,
    "events": [
+    "b348a87fbf",
     "1ab971b9cb"
    ],
    "level": "low"

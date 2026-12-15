@@ -126,6 +126,20 @@
   "detail": "Тимирязев Центр"
  },
  {
+  "id": "38f51d2687",
+  "title": "ИНТЕРЛАКОКРАСКА",
+  "start": "2027-03-15",
+  "end": "2027-03-18",
+  "venue": "Тимирязев Центр",
+  "km": 8.3,
+  "base_weight": 3,
+  "weight": 3.0,
+  "category": "выставка/форум",
+  "source": "timiryazev",
+  "url": "https://texpo.ru/expo/mart-2027/interlakokraska-/",
+  "detail": "Тимирязев Центр"
+ },
+ {
   "id": "0479b80628",
   "title": "BeviTec",
   "start": "2027-03-23",

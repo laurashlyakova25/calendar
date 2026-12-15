@@ -1,19 +1,5 @@
 [
  {
-  "id": "0d64909980",
-  "title": "SARYCHEV POWER EXPO",
-  "start": "2026-12-12",
-  "end": "2026-12-13",
-  "venue": "ВДНХ",
-  "km": 7.1,
-  "base_weight": 2,
-  "weight": 2.0,
-  "category": "выставка/форум",
-  "source": "vdnh_expo",
-  "url": "https://expo.vdnh.ru/events/34",
-  "detail": "ВДНХ ЭКСПО"
- },
- {
   "id": "e48ae75d12",
   "title": "Международная специализированная выставка пластмасс и каучуков RUPLASTICA",
   "start": "2027-01-26",
@@ -109,6 +95,20 @@
   "category": "выставка/форум",
   "source": "vdnh_expo",
   "url": "https://expo.vdnh.ru/events/38",
+  "detail": "ВДНХ ЭКСПО"
+ },
+ {
+  "id": "b348a87fbf",
+  "title": "13-я Международная выставка лифтов и подъемного оборудования «Russian Elevator week 2027»",
+  "start": "2027-06-07",
+  "end": "2027-06-09",
+  "venue": "ВДНХ",
+  "km": 7.1,
+  "base_weight": 2,
+  "weight": 2.0,
+  "category": "выставка/форум",
+  "source": "vdnh_expo",
+  "url": "https://expo.vdnh.ru/events/32",
   "detail": "ВДНХ ЭКСПО"
  }
 ]
