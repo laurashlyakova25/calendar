@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:18",
+ "generated_at": "2026-12-17T12:44",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -2337,13 +2337,6 @@
   }
  ],
  "days": {
-  "2026-12-16": {
-   "score": 3.0,
-   "events": [
-    "ab1a0cefb1"
-   ],
-   "level": "low"
-  },
   "2026-12-17": {
    "score": 3.0,
    "events": [
