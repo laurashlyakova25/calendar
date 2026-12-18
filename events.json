@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:44",
+ "generated_at": "2026-12-18T12:30",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -33,7 +33,7 @@
   },
   "holidays": {
    "ok": true,
-   "count": 17,
+   "count": 18,
    "note": "официальный календарь недоступен, взяты базовые праздники и поправки из config.json"
   },
   "manual": {
@@ -2337,13 +2337,6 @@
   }
  ],
  "days": {
-  "2026-12-17": {
-   "score": 3.0,
-   "events": [
-    "ab1a0cefb1"
-   ],
-   "level": "low"
-  },
   "2026-12-18": {
    "score": 8.1,
    "events": [
@@ -4158,6 +4151,11 @@
    "level": "low"
   },
   "2028-01-16": {
+   "score": 1.0,
+   "events": [],
+   "level": "low"
+  },
+  "2028-01-22": {
    "score": 1.0,
    "events": [],
    "level": "low"
