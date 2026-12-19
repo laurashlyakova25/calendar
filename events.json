@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:30",
+ "generated_at": "2026-12-19T12:08",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -33,7 +33,7 @@
   },
   "holidays": {
    "ok": true,
-   "count": 18,
+   "count": 19,
    "note": "официальный календарь недоступен, взяты базовые праздники и поправки из config.json"
   },
   "manual": {
@@ -55,20 +55,6 @@
    "source": "timiryazev",
    "url": "https://texpo.ru/expo/dekabr-2026/ladya-zimnyaya-skazka-2026/",
    "detail": "Тимирязев Центр"
-  },
-  {
-   "id": "9e1c4b3bee",
-   "title": "NЮ",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "venue": "ЦСКА Арена",
-   "km": 5.5,
-   "base_weight": 3.0,
-   "weight": 3.0,
-   "category": "концерт/шоу",
-   "source": "manual",
-   "url": "https://msk.kassir.ru/selection/samyie-ojidaemyie-kontsertyi",
-   "detail": ""
   },
   {
    "id": "94b701b01a",
@@ -2337,15 +2323,6 @@
   }
  ],
  "days": {
-  "2026-12-18": {
-   "score": 8.1,
-   "events": [
-    "ab1a0cefb1",
-    "9e1c4b3bee",
-    "f74a88a294"
-   ],
-   "level": "medium"
-  },
   "2026-12-19": {
    "score": 10.0,
    "events": [
@@ -4156,6 +4133,11 @@
    "level": "low"
   },
   "2028-01-22": {
+   "score": 1.0,
+   "events": [],
+   "level": "low"
+  },
+  "2028-01-23": {
    "score": 1.0,
    "events": [],
    "level": "low"
