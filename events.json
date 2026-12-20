@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:08",
+ "generated_at": "2026-12-20T12:18",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -17,7 +17,7 @@
   },
   "concertinfo": {
    "ok": true,
-   "count": 17
+   "count": 22
   },
   "vdnh_expo": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "holidays": {
    "ok": true,
-   "count": 19,
+   "count": 18,
    "note": "официальный календарь недоступен, взяты базовые праздники и поправки из config.json"
   },
   "manual": {
@@ -55,20 +55,6 @@
    "source": "timiryazev",
    "url": "https://texpo.ru/expo/dekabr-2026/ladya-zimnyaya-skazka-2026/",
    "detail": "Тимирязев Центр"
-  },
-  {
-   "id": "94b701b01a",
-   "title": "Пикник",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "venue": "ВТБ Арена",
-   "km": 4.0,
-   "base_weight": 3,
-   "weight": 3.0,
-   "category": "концерт/шоу",
-   "source": "concertinfo",
-   "url": "https://concertinfo.ru/gig/39547/",
-   "detail": "ВТБ Арена"
   },
   {
    "id": "f74a88a294",
@@ -436,6 +422,20 @@
    "detail": "VK Stadium"
   },
   {
+   "id": "9e79b06ae2",
+   "title": "Нотр-Дам де Пари в проекте Opera XXI",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "venue": "Государственный Кремлёвский дворец",
+   "km": 1.7,
+   "base_weight": 1,
+   "weight": 1.5,
+   "category": "концерт/шоу",
+   "source": "concertinfo",
+   "url": "https://concertinfo.ru/gig/41403/",
+   "detail": "Государственный Кремлёвский дворец"
+  },
+  {
    "id": "fd716fe61d",
    "title": "CPM — Collection Première Moscow — Международная специализированная выставка индустрии моды",
    "start": "2027-02-23",
@@ -532,6 +532,20 @@
    "source": "timiryazev",
    "url": "https://texpo.ru/expo/aprel-2027/cabex2027/",
    "detail": "Тимирязев Центр"
+  },
+  {
+   "id": "d8b510c056",
+   "title": "Pizza",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "venue": "VK Stadium",
+   "km": 7.3,
+   "base_weight": 2,
+   "weight": 2.0,
+   "category": "концерт/шоу",
+   "source": "concertinfo",
+   "url": "https://concertinfo.ru/gig/41387/",
+   "detail": "VK Stadium"
   },
   {
    "id": "be576d3e46",
@@ -1052,6 +1066,20 @@
    "detail": "Государственный Кремлёвский дворец"
   },
   {
+   "id": "33e42c9ce6",
+   "title": "madk1d",
+   "start": "2027-04-09",
+   "end": "2027-04-09",
+   "venue": "VK Stadium",
+   "km": 7.3,
+   "base_weight": 2,
+   "weight": 2.0,
+   "category": "концерт/шоу",
+   "source": "concertinfo",
+   "url": "https://concertinfo.ru/gig/41359/",
+   "detail": "VK Stadium"
+  },
+  {
    "id": "601c9ca109",
    "title": "ШИНЫ, РТИ И КАУЧУКИ-2027",
    "start": "2027-04-12",
@@ -1290,6 +1318,20 @@
    "detail": "Тимирязев Центр"
   },
   {
+   "id": "5e9a9e402b",
+   "title": "Андрей Катиков",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "venue": "VK Stadium",
+   "km": 7.3,
+   "base_weight": 2,
+   "weight": 2.0,
+   "category": "концерт/шоу",
+   "source": "concertinfo",
+   "url": "https://concertinfo.ru/gig/41353/",
+   "detail": "VK Stadium"
+  },
+  {
    "id": "7441774130",
    "title": "ДЕНТАЛ САЛОН 2027",
    "start": "2027-04-26",
@@ -1344,6 +1386,20 @@
    "source": "crocus_expo",
    "url": "https://www.metobr-expo.ru",
    "detail": "27-я международная специализированная выставка оборудования, приборов и инструментов для металлообрабатывающей промышленности · залов: 10"
+  },
+  {
+   "id": "b589ad5129",
+   "title": "Комната культуры",
+   "start": "2027-05-14",
+   "end": "2027-05-14",
+   "venue": "ВТБ Арена",
+   "km": 4.0,
+   "base_weight": 3,
+   "weight": 3.0,
+   "category": "концерт/шоу",
+   "source": "concertinfo",
+   "url": "https://concertinfo.ru/gig/41351/",
+   "detail": "ВТБ Арена"
   },
   {
    "id": "9653836b27",
@@ -1456,6 +1512,20 @@
    "source": "crocus_expo",
    "url": "https://www.elektro-expo.ru",
    "detail": "35-я международная выставка «Электрооборудование. Светотехника. Автоматизация зданий и сооружений» · залов: 2"
+  },
+  {
+   "id": "242b9613ce",
+   "title": "Александр Маршал",
+   "start": "2027-06-09",
+   "end": "2027-06-09",
+   "venue": "Государственный Кремлёвский дворец",
+   "km": 1.7,
+   "base_weight": 1,
+   "weight": 1.5,
+   "category": "концерт/шоу",
+   "source": "concertinfo",
+   "url": "https://concertinfo.ru/gig/41347/",
+   "detail": "Государственный Кремлёвский дворец"
   },
   {
    "id": "c053b4a61b",
@@ -2323,15 +2393,6 @@
   }
  ],
  "days": {
-  "2026-12-19": {
-   "score": 10.0,
-   "events": [
-    "ab1a0cefb1",
-    "94b701b01a",
-    "f74a88a294"
-   ],
-   "level": "high"
-  },
   "2026-12-20": {
    "score": 4.8,
    "events": [
@@ -2598,12 +2659,13 @@
    "level": "medium"
   },
   "2027-02-20": {
-   "score": 7.2,
+   "score": 8.8,
    "events": [
     "e99926e462",
     "2db16609be",
     "4f9651e01f",
-    "0b8cd59a33"
+    "0b8cd59a33",
+    "9e79b06ae2"
    ],
    "level": "medium"
   },
@@ -2704,6 +2766,13 @@
    "events": [
     "d6a92f2f0c",
     "d263a07751"
+   ],
+   "level": "low"
+  },
+  "2027-03-06": {
+   "score": 2.0,
+   "events": [
+    "d8b510c056"
    ],
    "level": "low"
   },
@@ -2999,10 +3068,11 @@
    "level": "medium"
   },
   "2027-04-09": {
-   "score": 1.8,
+   "score": 3.8,
    "events": [
     "228e7660a5",
-    "01c08775e7"
+    "01c08775e7",
+    "33e42c9ce6"
    ],
    "level": "low"
   },
@@ -3145,6 +3215,13 @@
    ],
    "level": "low"
   },
+  "2027-04-24": {
+   "score": 2.0,
+   "events": [
+    "5e9a9e402b"
+   ],
+   "level": "low"
+  },
   "2027-04-25": {
    "score": 1.5,
    "events": [
@@ -3217,12 +3294,13 @@
    "level": "medium"
   },
   "2027-05-14": {
-   "score": 3.5,
+   "score": 6.5,
    "events": [
     "d94fddc647",
+    "b589ad5129",
     "9653836b27"
    ],
-   "level": "low"
+   "level": "medium"
   },
   "2027-05-24": {
    "score": 9.8,
@@ -3316,12 +3394,13 @@
    "level": "medium"
   },
   "2027-06-09": {
-   "score": 2.7,
+   "score": 4.2,
    "events": [
     "b348a87fbf",
-    "1ab971b9cb"
+    "1ab971b9cb",
+    "242b9613ce"
    ],
-   "level": "low"
+   "level": "medium"
   },
   "2027-06-10": {
    "score": 0.6,

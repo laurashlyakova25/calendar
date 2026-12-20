@@ -1,16 +1,16 @@
 [
  {
-  "id": "94b701b01a",
-  "title": "Пикник",
-  "start": "2026-12-19",
-  "end": "2026-12-19",
+  "id": "b589ad5129",
+  "title": "Комната культуры",
+  "start": "2027-05-14",
+  "end": "2027-05-14",
   "venue": "ВТБ Арена",
   "km": 4.0,
   "base_weight": 3,
   "weight": 3.0,
   "category": "концерт/шоу",
   "source": "concertinfo",
-  "url": "https://concertinfo.ru/gig/39547/",
+  "url": "https://concertinfo.ru/gig/41351/",
   "detail": "ВТБ Арена"
  },
  {
@@ -70,6 +70,20 @@
   "detail": "Live Арена"
  },
  {
+  "id": "9e79b06ae2",
+  "title": "Нотр-Дам де Пари в проекте Opera XXI",
+  "start": "2027-02-20",
+  "end": "2027-02-20",
+  "venue": "Государственный Кремлёвский дворец",
+  "km": 1.7,
+  "base_weight": 1,
+  "weight": 1.5,
+  "category": "концерт/шоу",
+  "source": "concertinfo",
+  "url": "https://concertinfo.ru/gig/41403/",
+  "detail": "Государственный Кремлёвский дворец"
+ },
+ {
   "id": "029c9dbd1f",
   "title": "Linkin Park, симфоническое шоу с голосом Честера Беннингтона",
   "start": "2027-03-26",
@@ -109,6 +123,20 @@
   "category": "концерт/шоу",
   "source": "concertinfo",
   "url": "https://concertinfo.ru/gig/39545/",
+  "detail": "Государственный Кремлёвский дворец"
+ },
+ {
+  "id": "242b9613ce",
+  "title": "Александр Маршал",
+  "start": "2027-06-09",
+  "end": "2027-06-09",
+  "venue": "Государственный Кремлёвский дворец",
+  "km": 1.7,
+  "base_weight": 1,
+  "weight": 1.5,
+  "category": "концерт/шоу",
+  "source": "concertinfo",
+  "url": "https://concertinfo.ru/gig/41347/",
   "detail": "Государственный Кремлёвский дворец"
  },
  {
@@ -182,6 +210,20 @@
   "detail": "VK Stadium"
  },
  {
+  "id": "d8b510c056",
+  "title": "Pizza",
+  "start": "2027-03-06",
+  "end": "2027-03-06",
+  "venue": "VK Stadium",
+  "km": 7.3,
+  "base_weight": 2,
+  "weight": 2.0,
+  "category": "концерт/шоу",
+  "source": "concertinfo",
+  "url": "https://concertinfo.ru/gig/41387/",
+  "detail": "VK Stadium"
+ },
+ {
   "id": "70e954e2f7",
   "title": "Beautiful Boys",
   "start": "2027-03-13",
@@ -193,6 +235,20 @@
   "category": "концерт/шоу",
   "source": "concertinfo",
   "url": "https://concertinfo.ru/gig/40320/",
+  "detail": "VK Stadium"
+ },
+ {
+  "id": "33e42c9ce6",
+  "title": "madk1d",
+  "start": "2027-04-09",
+  "end": "2027-04-09",
+  "venue": "VK Stadium",
+  "km": 7.3,
+  "base_weight": 2,
+  "weight": 2.0,
+  "category": "концерт/шоу",
+  "source": "concertinfo",
+  "url": "https://concertinfo.ru/gig/41359/",
   "detail": "VK Stadium"
  },
  {
@@ -221,6 +277,20 @@
   "category": "концерт/шоу",
   "source": "concertinfo",
   "url": "https://concertinfo.ru/gig/40946/",
+  "detail": "VK Stadium"
+ },
+ {
+  "id": "5e9a9e402b",
+  "title": "Андрей Катиков",
+  "start": "2027-04-24",
+  "end": "2027-04-24",
+  "venue": "VK Stadium",
+  "km": 7.3,
+  "base_weight": 2,
+  "weight": 2.0,
+  "category": "концерт/шоу",
+  "source": "concertinfo",
+  "url": "https://concertinfo.ru/gig/41353/",
   "detail": "VK Stadium"
  },
  {
