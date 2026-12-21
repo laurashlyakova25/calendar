@@ -154,20 +154,6 @@
   "detail": "Лукойл Арена"
  },
  {
-  "id": "527a23bc6b",
-  "title": "Смешband",
-  "start": "2026-12-20",
-  "end": "2026-12-20",
-  "venue": "VK Stadium",
-  "km": 7.3,
-  "base_weight": 2,
-  "weight": 2.0,
-  "category": "концерт/шоу",
-  "source": "concertinfo",
-  "url": "https://concertinfo.ru/gig/39792/",
-  "detail": "VK Stadium"
- },
- {
   "id": "f1e4865697",
   "title": "Главная Metal Ёлка страны",
   "start": "2026-12-31",

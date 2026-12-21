@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:18",
+ "generated_at": "2026-12-21T13:29",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -17,7 +17,7 @@
   },
   "concertinfo": {
    "ok": true,
-   "count": 22
+   "count": 21
   },
   "vdnh_expo": {
    "ok": true,
@@ -25,7 +25,7 @@
   },
   "timiryazev": {
    "ok": true,
-   "count": 24
+   "count": 23
   },
   "expocentr": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "holidays": {
    "ok": true,
-   "count": 18,
+   "count": 17,
    "note": "официальный календарь недоступен, взяты базовые праздники и поправки из config.json"
   },
   "manual": {
@@ -42,48 +42,6 @@
   }
  },
  "events": [
-  {
-   "id": "ab1a0cefb1",
-   "title": "Ладья. Зимняя сказка-2026",
-   "start": "2026-12-16",
-   "end": "2026-12-20",
-   "venue": "Тимирязев Центр",
-   "km": 8.3,
-   "base_weight": 3,
-   "weight": 3.0,
-   "category": "выставка/форум",
-   "source": "timiryazev",
-   "url": "https://texpo.ru/expo/dekabr-2026/ladya-zimnyaya-skazka-2026/",
-   "detail": "Тимирязев Центр"
-  },
-  {
-   "id": "f74a88a294",
-   "title": "Филипп Киркоров",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "venue": "Live Арена",
-   "km": null,
-   "base_weight": 3.0,
-   "weight": 3.0,
-   "category": "концерт/шоу",
-   "source": "manual",
-   "url": "https://msk.kassir.ru/selection/samyie-ojidaemyie-kontsertyi",
-   "detail": "Проверить год: на сайте кассы год не указан"
-  },
-  {
-   "id": "527a23bc6b",
-   "title": "Смешband",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "venue": "VK Stadium",
-   "km": 7.3,
-   "base_weight": 2,
-   "weight": 2.0,
-   "category": "концерт/шоу",
-   "source": "concertinfo",
-   "url": "https://concertinfo.ru/gig/39792/",
-   "detail": "VK Stadium"
-  },
   {
    "id": "c4f9ce4783",
    "title": "Алиса",
@@ -2393,15 +2351,6 @@
   }
  ],
  "days": {
-  "2026-12-20": {
-   "score": 4.8,
-   "events": [
-    "ab1a0cefb1",
-    "f74a88a294",
-    "527a23bc6b"
-   ],
-   "level": "medium"
-  },
   "2026-12-25": {
    "score": 4.0,
    "events": [

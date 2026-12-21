@@ -1,19 +1,5 @@
 [
  {
-  "id": "ab1a0cefb1",
-  "title": "Ладья. Зимняя сказка-2026",
-  "start": "2026-12-16",
-  "end": "2026-12-20",
-  "venue": "Тимирязев Центр",
-  "km": 8.3,
-  "base_weight": 3,
-  "weight": 3.0,
-  "category": "выставка/форум",
-  "source": "timiryazev",
-  "url": "https://texpo.ru/expo/dekabr-2026/ladya-zimnyaya-skazka-2026/",
-  "detail": "Тимирязев Центр"
- },
- {
   "id": "17f3c4e31d",
   "title": "Охота и рыболовство на Руси",
   "start": "2027-02-04",
