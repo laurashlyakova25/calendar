@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:29",
+ "generated_at": "2026-12-22T13:06",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -1444,17 +1444,17 @@
    "detail": "ВДНХ ЭКСПО"
   },
   {
-   "id": "b348a87fbf",
-   "title": "13-я Международная выставка лифтов и подъемного оборудования «Russian Elevator week 2027»",
-   "start": "2027-06-07",
-   "end": "2027-06-09",
+   "id": "d3eb9c2eb1",
+   "title": "24-ая Международная специализированная выставка «Защищенный грунт России»",
+   "start": "2027-05-26",
+   "end": "2027-05-28",
    "venue": "ВДНХ",
    "km": 7.1,
    "base_weight": 2,
    "weight": 2.0,
    "category": "выставка/форум",
    "source": "vdnh_expo",
-   "url": "https://expo.vdnh.ru/events/32",
+   "url": "https://expo.vdnh.ru/events/50",
    "detail": "ВДНХ ЭКСПО"
   },
   {
@@ -3262,46 +3262,50 @@
    "level": "high"
   },
   "2027-05-25": {
-   "score": 15.4,
+   "score": 16.8,
    "events": [
     "7b3540172d",
     "6704716275",
     "28396bfcf8",
     "9ed614f36f",
-    "9b07c27c23"
+    "9b07c27c23",
+    "d3eb9c2eb1"
    ],
    "level": "high"
   },
   "2027-05-26": {
-   "score": 16.0,
+   "score": 18.0,
    "events": [
     "7b3540172d",
     "6704716275",
     "28396bfcf8",
     "9ed614f36f",
-    "9b07c27c23"
+    "9b07c27c23",
+    "d3eb9c2eb1"
    ],
    "level": "high"
   },
   "2027-05-27": {
-   "score": 16.0,
+   "score": 18.0,
    "events": [
     "7b3540172d",
     "6704716275",
     "28396bfcf8",
     "9ed614f36f",
-    "9b07c27c23"
+    "9b07c27c23",
+    "d3eb9c2eb1"
    ],
    "level": "high"
   },
   "2027-05-28": {
-   "score": 6.2,
+   "score": 6.8,
    "events": [
     "7b3540172d",
     "6704716275",
     "28396bfcf8",
     "9ed614f36f",
-    "9b07c27c23"
+    "9b07c27c23",
+    "d3eb9c2eb1"
    ],
    "level": "medium"
   },
@@ -3319,37 +3323,27 @@
    ],
    "level": "low"
   },
-  "2027-06-06": {
-   "score": 1.4,
-   "events": [
-    "b348a87fbf"
-   ],
-   "level": "low"
-  },
   "2027-06-07": {
-   "score": 3.5,
+   "score": 1.5,
    "events": [
-    "b348a87fbf",
     "1ab971b9cb"
    ],
    "level": "low"
   },
   "2027-06-08": {
-   "score": 4.1,
+   "score": 2.1,
    "events": [
-    "b348a87fbf",
     "1ab971b9cb"
    ],
-   "level": "medium"
+   "level": "low"
   },
   "2027-06-09": {
-   "score": 4.2,
+   "score": 3.6,
    "events": [
-    "b348a87fbf",
     "1ab971b9cb",
     "242b9613ce"
    ],
-   "level": "medium"
+   "level": "low"
   },
   "2027-06-10": {
    "score": 0.6,

@@ -98,17 +98,17 @@
   "detail": "ВДНХ ЭКСПО"
  },
  {
-  "id": "b348a87fbf",
-  "title": "13-я Международная выставка лифтов и подъемного оборудования «Russian Elevator week 2027»",
-  "start": "2027-06-07",
-  "end": "2027-06-09",
+  "id": "d3eb9c2eb1",
+  "title": "24-ая Международная специализированная выставка «Защищенный грунт России»",
+  "start": "2027-05-26",
+  "end": "2027-05-28",
   "venue": "ВДНХ",
   "km": 7.1,
   "base_weight": 2,
   "weight": 2.0,
   "category": "выставка/форум",
   "source": "vdnh_expo",
-  "url": "https://expo.vdnh.ru/events/32",
+  "url": "https://expo.vdnh.ru/events/50",
   "detail": "ВДНХ ЭКСПО"
  }
 ]
