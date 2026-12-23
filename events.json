@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:06",
+ "generated_at": "2026-12-23T12:53",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -17,7 +17,7 @@
   },
   "concertinfo": {
    "ok": true,
-   "count": 21
+   "count": 22
   },
   "vdnh_expo": {
    "ok": true,
@@ -391,6 +391,20 @@
    "category": "концерт/шоу",
    "source": "concertinfo",
    "url": "https://concertinfo.ru/gig/41403/",
+   "detail": "Государственный Кремлёвский дворец"
+  },
+  {
+   "id": "04f603bea7",
+   "title": "Rock Voice Orchestra. Хиты Nirvana с голосом Курта Кобейна",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "venue": "Государственный Кремлёвский дворец",
+   "km": 1.7,
+   "base_weight": 1,
+   "weight": 1.5,
+   "category": "концерт/шоу",
+   "source": "concertinfo",
+   "url": "https://concertinfo.ru/gig/41307/",
    "detail": "Государственный Кремлёвский дворец"
   },
   {
@@ -2619,10 +2633,11 @@
    "level": "medium"
   },
   "2027-02-21": {
-   "score": 4.2,
+   "score": 5.7,
    "events": [
     "2db16609be",
-    "4f9651e01f"
+    "4f9651e01f",
+    "04f603bea7"
    ],
    "level": "medium"
   },

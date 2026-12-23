@@ -84,6 +84,20 @@
   "detail": "Государственный Кремлёвский дворец"
  },
  {
+  "id": "04f603bea7",
+  "title": "Rock Voice Orchestra. Хиты Nirvana с голосом Курта Кобейна",
+  "start": "2027-02-21",
+  "end": "2027-02-21",
+  "venue": "Государственный Кремлёвский дворец",
+  "km": 1.7,
+  "base_weight": 1,
+  "weight": 1.5,
+  "category": "концерт/шоу",
+  "source": "concertinfo",
+  "url": "https://concertinfo.ru/gig/41307/",
+  "detail": "Государственный Кремлёвский дворец"
+ },
+ {
   "id": "029c9dbd1f",
   "title": "Linkin Park, симфоническое шоу с голосом Честера Беннингтона",
   "start": "2027-03-26",
