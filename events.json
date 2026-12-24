@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:53",
+ "generated_at": "2026-12-24T13:14",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -25,7 +25,7 @@
   },
   "timiryazev": {
    "ok": true,
-   "count": 23
+   "count": 24
   },
   "expocentr": {
    "ok": true,
@@ -2144,6 +2144,20 @@
    "detail": "38-я международная выставка «Мебель, фурнитура и обивочные материалы» · залов: 3"
   },
   {
+   "id": "fdb3a235bf",
+   "title": "ЭЛЕКТРИЧЕСКИЕ СЕТИ",
+   "start": "2027-11-23",
+   "end": "2027-11-25",
+   "venue": "Тимирязев Центр",
+   "km": 8.3,
+   "base_weight": 3,
+   "weight": 3.0,
+   "category": "выставка/форум",
+   "source": "timiryazev",
+   "url": "https://texpo.ru/expo/noyabrya-2027/elektricheskie-seti--/",
+   "detail": "Тимирязев Центр"
+  },
+  {
    "id": "4de175b4ef",
    "title": "Pharmtech & Ingredients",
    "start": "2027-11-23",
@@ -3964,40 +3978,44 @@
    "level": "low"
   },
   "2027-11-22": {
-   "score": 5.2,
+   "score": 7.3,
    "events": [
     "e8b7e8a29d",
+    "fdb3a235bf",
     "4de175b4ef",
     "382aa3cacd"
    ],
    "level": "medium"
   },
   "2027-11-23": {
-   "score": 6.3,
+   "score": 9.3,
    "events": [
     "e8b7e8a29d",
+    "fdb3a235bf",
     "4de175b4ef",
     "382aa3cacd"
    ],
-   "level": "medium"
+   "level": "high"
   },
   "2027-11-24": {
-   "score": 6.3,
+   "score": 9.3,
    "events": [
     "e8b7e8a29d",
+    "fdb3a235bf",
+    "4de175b4ef",
+    "382aa3cacd"
+   ],
+   "level": "high"
+  },
+  "2027-11-25": {
+   "score": 4.3,
+   "events": [
+    "e8b7e8a29d",
+    "fdb3a235bf",
     "4de175b4ef",
     "382aa3cacd"
    ],
    "level": "medium"
-  },
-  "2027-11-25": {
-   "score": 3.4,
-   "events": [
-    "e8b7e8a29d",
-    "4de175b4ef",
-    "382aa3cacd"
-   ],
-   "level": "low"
   },
   "2027-11-26": {
    "score": 0.6,
