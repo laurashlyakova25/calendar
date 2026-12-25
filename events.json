@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:14",
+ "generated_at": "2026-12-25T13:24",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -25,7 +25,7 @@
   },
   "timiryazev": {
    "ok": true,
-   "count": 24
+   "count": 25
   },
   "expocentr": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "holidays": {
    "ok": true,
-   "count": 17,
+   "count": 18,
    "note": "официальный календарь недоступен, взяты базовые праздники и поправки из config.json"
   },
   "manual": {
@@ -756,6 +756,20 @@
    "source": "crocus_expo",
    "url": "https://christmasbox.ru",
    "detail": "Международная B2B-выставка · залов: 1"
+  },
+  {
+   "id": "7746565a11",
+   "title": "АВТОНОМНЫЕ ИСТОЧНИКИ ТОКА",
+   "start": "2027-03-17",
+   "end": "2027-03-19",
+   "venue": "Тимирязев Центр",
+   "km": 8.3,
+   "base_weight": 3,
+   "weight": 3.0,
+   "category": "выставка/форум",
+   "source": "timiryazev",
+   "url": "https://texpo.ru/expo/mart-2027/avtonomnye-istochniki-toka-/",
+   "detail": "Тимирязев Центр"
   },
   {
    "id": "bc2efeceff",
@@ -2818,7 +2832,7 @@
    "level": "high"
   },
   "2027-03-16": {
-   "score": 26.1,
+   "score": 28.2,
    "events": [
     "38f51d2687",
     "3db150ce06",
@@ -2833,12 +2847,13 @@
     "04802261eb",
     "c58ee6ba72",
     "4feb44489f",
+    "7746565a11",
     "bc2efeceff"
    ],
    "level": "high"
   },
   "2027-03-17": {
-   "score": 26.7,
+   "score": 29.7,
    "events": [
     "38f51d2687",
     "3db150ce06",
@@ -2853,12 +2868,13 @@
     "04802261eb",
     "c58ee6ba72",
     "4feb44489f",
+    "7746565a11",
     "bc2efeceff"
    ],
    "level": "high"
   },
   "2027-03-18": {
-   "score": 9.4,
+   "score": 12.4,
    "events": [
     "38f51d2687",
     "3db150ce06",
@@ -2873,13 +2889,15 @@
     "04802261eb",
     "c58ee6ba72",
     "4feb44489f",
+    "7746565a11",
     "bc2efeceff"
    ],
    "level": "high"
   },
   "2027-03-19": {
-   "score": 0.6,
+   "score": 1.5,
    "events": [
+    "7746565a11",
     "bc2efeceff"
    ],
    "level": "low"
@@ -4193,6 +4211,11 @@
    "level": "low"
   },
   "2028-01-23": {
+   "score": 1.0,
+   "events": [],
+   "level": "low"
+  },
+  "2028-01-29": {
    "score": 1.0,
    "events": [],
    "level": "low"

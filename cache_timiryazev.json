@@ -126,6 +126,20 @@
   "detail": "Тимирязев Центр"
  },
  {
+  "id": "7746565a11",
+  "title": "АВТОНОМНЫЕ ИСТОЧНИКИ ТОКА",
+  "start": "2027-03-17",
+  "end": "2027-03-19",
+  "venue": "Тимирязев Центр",
+  "km": 8.3,
+  "base_weight": 3,
+  "weight": 3.0,
+  "category": "выставка/форум",
+  "source": "timiryazev",
+  "url": "https://texpo.ru/expo/mart-2027/avtonomnye-istochniki-toka-/",
+  "detail": "Тимирязев Центр"
+ },
+ {
   "id": "0479b80628",
   "title": "BeviTec",
   "start": "2027-03-23",
