@@ -28,20 +28,6 @@
   "detail": "ВТБ Арена"
  },
  {
-  "id": "c4f9ce4783",
-  "title": "Алиса",
-  "start": "2026-12-25",
-  "end": "2026-12-25",
-  "venue": "Live Арена",
-  "km": null,
-  "base_weight": 3,
-  "weight": 3.0,
-  "category": "концерт/шоу",
-  "source": "concertinfo",
-  "url": "https://concertinfo.ru/gig/38764/",
-  "detail": "Live Арена"
- },
- {
   "id": "246a625f9d",
   "title": "Вадим Самойлов",
   "start": "2027-03-27",

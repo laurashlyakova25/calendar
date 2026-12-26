@@ -336,6 +336,20 @@
   "detail": "Тимирязев Центр"
  },
  {
+  "id": "20f6d59001",
+  "title": "Русский дом",
+  "start": "2027-08-25",
+  "end": "2027-08-28",
+  "venue": "Тимирязев Центр",
+  "km": 8.3,
+  "base_weight": 3,
+  "weight": 3.0,
+  "category": "выставка/форум",
+  "source": "timiryazev",
+  "url": "https://texpo.ru/expo/avgust-2027/russkiy-dom-/",
+  "detail": "Тимирязев Центр"
+ },
+ {
   "id": "fdb3a235bf",
   "title": "ЭЛЕКТРИЧЕСКИЕ СЕТИ",
   "start": "2027-11-23",

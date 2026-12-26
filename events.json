@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:24",
+ "generated_at": "2026-12-26T12:51",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -17,7 +17,7 @@
   },
   "concertinfo": {
    "ok": true,
-   "count": 22
+   "count": 21
   },
   "vdnh_expo": {
    "ok": true,
@@ -25,7 +25,7 @@
   },
   "timiryazev": {
    "ok": true,
-   "count": 25
+   "count": 26
   },
   "expocentr": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "holidays": {
    "ok": true,
-   "count": 18,
+   "count": 19,
    "note": "официальный календарь недоступен, взяты базовые праздники и поправки из config.json"
   },
   "manual": {
@@ -42,20 +42,6 @@
   }
  },
  "events": [
-  {
-   "id": "c4f9ce4783",
-   "title": "Алиса",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "venue": "Live Арена",
-   "km": null,
-   "base_weight": 3,
-   "weight": 3.0,
-   "category": "концерт/шоу",
-   "source": "concertinfo",
-   "url": "https://concertinfo.ru/gig/38764/",
-   "detail": "Live Арена"
-  },
   {
    "id": "6b06841ff0",
    "title": "Новогодняя Шоу-выставка чемпионов",
@@ -1668,6 +1654,20 @@
    "detail": "Международная выставка автомобильной индустрии · залов: 4"
   },
   {
+   "id": "20f6d59001",
+   "title": "Русский дом",
+   "start": "2027-08-25",
+   "end": "2027-08-28",
+   "venue": "Тимирязев Центр",
+   "km": 8.3,
+   "base_weight": 3,
+   "weight": 3.0,
+   "category": "выставка/форум",
+   "source": "timiryazev",
+   "url": "https://texpo.ru/expo/avgust-2027/russkiy-dom-/",
+   "detail": "Тимирязев Центр"
+  },
+  {
    "id": "3cb7aedd9b",
    "title": "IPSA",
    "start": "2027-08-26",
@@ -2393,14 +2393,6 @@
   }
  ],
  "days": {
-  "2026-12-25": {
-   "score": 4.0,
-   "events": [
-    "c4f9ce4783",
-    "6b06841ff0"
-   ],
-   "level": "medium"
-  },
   "2026-12-26": {
    "score": 2.4,
    "events": [
@@ -3557,24 +3549,41 @@
    ],
    "level": "low"
   },
-  "2027-08-25": {
-   "score": 1.0,
+  "2027-08-24": {
+   "score": 2.1,
    "events": [
-    "3cb7aedd9b"
+    "20f6d59001"
    ],
    "level": "low"
+  },
+  "2027-08-25": {
+   "score": 4.0,
+   "events": [
+    "20f6d59001",
+    "3cb7aedd9b"
+   ],
+   "level": "medium"
   },
   "2027-08-26": {
-   "score": 1.4,
+   "score": 4.4,
    "events": [
+    "20f6d59001",
+    "3cb7aedd9b"
+   ],
+   "level": "medium"
+  },
+  "2027-08-27": {
+   "score": 3.4,
+   "events": [
+    "20f6d59001",
     "3cb7aedd9b"
    ],
    "level": "low"
   },
-  "2027-08-27": {
-   "score": 0.4,
+  "2027-08-28": {
+   "score": 0.9,
    "events": [
-    "3cb7aedd9b"
+    "20f6d59001"
    ],
    "level": "low"
   },
@@ -4216,6 +4225,11 @@
    "level": "low"
   },
   "2028-01-29": {
+   "score": 1.0,
+   "events": [],
+   "level": "low"
+  },
+  "2028-01-30": {
    "score": 1.0,
    "events": [],
    "level": "low"
