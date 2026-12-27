@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:51",
+ "generated_at": "2026-12-27T13:11",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -13,7 +13,7 @@
  "sources": {
   "crocus_expo": {
    "ok": true,
-   "count": 91
+   "count": 90
   },
   "concertinfo": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "holidays": {
    "ok": true,
-   "count": 19,
+   "count": 18,
    "note": "официальный календарь недоступен, взяты базовые праздники и поправки из config.json"
   },
   "manual": {
@@ -42,20 +42,6 @@
   }
  },
  "events": [
-  {
-   "id": "6b06841ff0",
-   "title": "Новогодняя Шоу-выставка чемпионов",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "venue": "Крокус Экспо",
-   "km": 15.1,
-   "base_weight": 2,
-   "weight": 1.4,
-   "category": "выставка",
-   "source": "crocus_expo",
-   "url": "https://brdgroomers.ru",
-   "detail": "Региональная выставка собак · залов: 1"
-  },
   {
    "id": "53077082e1",
    "title": "Новогодняя ночь",
@@ -2393,18 +2379,9 @@
   }
  ],
  "days": {
-  "2026-12-26": {
-   "score": 2.4,
-   "events": [
-    "6b06841ff0"
-   ],
-   "level": "low"
-  },
   "2026-12-27": {
-   "score": 1.4,
-   "events": [
-    "6b06841ff0"
-   ],
+   "score": 1.0,
+   "events": [],
    "level": "low"
   },
   "2026-12-31": {
