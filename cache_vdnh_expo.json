@@ -1,5 +1,19 @@
 [
  {
+  "id": "d19d086ced",
+  "title": "VII Московский международный фестиваль студенческого предпринимательства «Студфест»",
+  "start": "2027-01-25",
+  "end": "2027-01-28",
+  "venue": "ВДНХ",
+  "km": 7.1,
+  "base_weight": 2,
+  "weight": 2.0,
+  "category": "выставка/форум",
+  "source": "vdnh_expo",
+  "url": "https://expo.vdnh.ru/events/52",
+  "detail": "ВДНХ ЭКСПО"
+ },
+ {
   "id": "e48ae75d12",
   "title": "Международная специализированная выставка пластмасс и каучуков RUPLASTICA",
   "start": "2027-01-26",
@@ -95,20 +109,6 @@
   "category": "выставка/форум",
   "source": "vdnh_expo",
   "url": "https://expo.vdnh.ru/events/38",
-  "detail": "ВДНХ ЭКСПО"
- },
- {
-  "id": "d3eb9c2eb1",
-  "title": "24-ая Международная специализированная выставка «Защищенный грунт России»",
-  "start": "2027-05-26",
-  "end": "2027-05-28",
-  "venue": "ВДНХ",
-  "km": 7.1,
-  "base_weight": 2,
-  "weight": 2.0,
-  "category": "выставка/форум",
-  "source": "vdnh_expo",
-  "url": "https://expo.vdnh.ru/events/50",
   "detail": "ВДНХ ЭКСПО"
  }
 ]
