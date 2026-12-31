@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:39",
+ "generated_at": "2026-12-31T13:47",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -13,15 +13,18 @@
  "sources": {
   "crocus_expo": {
    "ok": true,
-   "count": 90
+   "count": 91,
+   "note": "Основной сайт не ответил; сохранены прежние события и добавлены данные резервной афиши ЭкспоАфиша. Список может быть неполным."
   },
   "concertinfo": {
    "ok": true,
    "count": 21
   },
   "vdnh_expo": {
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "count": 8,
+   "error": "официальный сайт и резервный каталог ВДНХ ЭКСПО недоступны",
+   "from_cache": true
   },
   "timiryazev": {
    "ok": true,
@@ -476,6 +479,20 @@
    "source": "crocus_expo",
    "url": "https://www.prod-expo.ru",
    "detail": "34-я международная выставка продуктов питания, напитков и сырья для их производства · залов: 11"
+  },
+  {
+   "id": "caa96a5c28",
+   "title": "Лучшие собаки России. Региональные шоу чемпионов РКФ",
+   "start": "2027-03-01",
+   "end": "2027-03-20",
+   "venue": "Крокус Экспо",
+   "km": 15.1,
+   "base_weight": 3,
+   "weight": 2.1,
+   "category": "выставка",
+   "source": "crocus_expo",
+   "url": "https://expoafisha.ru/ploshchadki/crocus-expo/raspisanie/",
+   "detail": "Резервная афиша ЭкспоАфиша · залов не указано"
   },
   {
    "id": "d263a07751",
@@ -2698,98 +2715,132 @@
    "level": "low"
   },
   "2027-02-28": {
-   "score": 3.4,
+   "score": 4.9,
    "events": [
-    "d6a92f2f0c"
+    "d6a92f2f0c",
+    "caa96a5c28"
    ],
-   "level": "low"
+   "level": "medium"
   },
   "2027-03-01": {
-   "score": 7.0,
+   "score": 9.1,
    "events": [
     "d6a92f2f0c",
+    "caa96a5c28",
     "d263a07751"
    ],
-   "level": "medium"
+   "level": "high"
   },
   "2027-03-02": {
-   "score": 7.9,
+   "score": 10.0,
    "events": [
     "d6a92f2f0c",
+    "caa96a5c28",
     "d263a07751"
    ],
-   "level": "medium"
+   "level": "high"
   },
   "2027-03-03": {
-   "score": 7.9,
+   "score": 10.0,
    "events": [
     "d6a92f2f0c",
+    "caa96a5c28",
+    "d263a07751"
+   ],
+   "level": "high"
+  },
+  "2027-03-04": {
+   "score": 4.5,
+   "events": [
+    "d6a92f2f0c",
+    "caa96a5c28",
     "d263a07751"
    ],
    "level": "medium"
   },
-  "2027-03-04": {
-   "score": 2.4,
+  "2027-03-05": {
+   "score": 2.1,
    "events": [
-    "d6a92f2f0c",
-    "d263a07751"
+    "caa96a5c28"
    ],
    "level": "low"
   },
   "2027-03-06": {
-   "score": 2.0,
+   "score": 4.1,
    "events": [
+    "caa96a5c28",
     "d8b510c056"
+   ],
+   "level": "medium"
+  },
+  "2027-03-07": {
+   "score": 2.1,
+   "events": [
+    "caa96a5c28"
+   ],
+   "level": "low"
+  },
+  "2027-03-08": {
+   "score": 2.1,
+   "events": [
+    "caa96a5c28"
    ],
    "level": "low"
   },
   "2027-03-09": {
-   "score": 1.0,
+   "score": 3.1,
    "events": [
+    "caa96a5c28",
     "be576d3e46"
    ],
    "level": "low"
   },
   "2027-03-10": {
-   "score": 1.4,
+   "score": 3.5,
    "events": [
+    "caa96a5c28",
     "be576d3e46"
    ],
    "level": "low"
   },
   "2027-03-11": {
-   "score": 1.4,
+   "score": 3.5,
    "events": [
+    "caa96a5c28",
     "be576d3e46"
    ],
    "level": "low"
   },
   "2027-03-12": {
-   "score": 3.4,
+   "score": 5.5,
    "events": [
+    "caa96a5c28",
     "be576d3e46",
     "a5c902675c"
    ],
-   "level": "low"
+   "level": "medium"
   },
   "2027-03-13": {
-   "score": 6.0,
+   "score": 8.1,
    "events": [
+    "caa96a5c28",
     "2f10110602",
     "70e954e2f7"
    ],
    "level": "medium"
   },
   "2027-03-14": {
-   "score": 2.1,
+   "score": 4.2,
    "events": [
+    "caa96a5c28",
     "38f51d2687"
    ],
-   "level": "low"
+   "level": "medium"
   },
   "2027-03-15": {
-   "score": 18.2,
+   "score": 20.3,
    "events": [
+    "caa96a5c28",
     "38f51d2687",
     "3db150ce06",
     "d5070b1797",
@@ -2807,8 +2858,9 @@
    "level": "high"
   },
   "2027-03-16": {
-   "score": 28.2,
+   "score": 30.3,
    "events": [
+    "caa96a5c28",
     "38f51d2687",
     "3db150ce06",
     "d5070b1797",
@@ -2828,8 +2880,9 @@
    "level": "high"
   },
   "2027-03-17": {
-   "score": 29.7,
+   "score": 31.8,
    "events": [
+    "caa96a5c28",
     "38f51d2687",
     "3db150ce06",
     "d5070b1797",
@@ -2849,8 +2902,9 @@
    "level": "high"
   },
   "2027-03-18": {
-   "score": 12.4,
+   "score": 14.5,
    "events": [
+    "caa96a5c28",
     "38f51d2687",
     "3db150ce06",
     "d5070b1797",
@@ -2870,16 +2924,18 @@
    "level": "high"
   },
   "2027-03-19": {
-   "score": 1.5,
+   "score": 3.6,
    "events": [
+    "caa96a5c28",
     "7746565a11",
     "bc2efeceff"
    ],
    "level": "low"
   },
   "2027-03-20": {
-   "score": 4.0,
+   "score": 4.6,
    "events": [
+    "caa96a5c28",
     "0799de94d8"
    ],
    "level": "medium"

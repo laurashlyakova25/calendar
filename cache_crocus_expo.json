@@ -1258,5 +1258,19 @@
   "source": "crocus_expo",
   "url": "https://www.zdravo-expo.ru",
   "detail": "залов: 4"
+ },
+ {
+  "id": "caa96a5c28",
+  "title": "Лучшие собаки России. Региональные шоу чемпионов РКФ",
+  "start": "2027-03-01",
+  "end": "2027-03-20",
+  "venue": "Крокус Экспо",
+  "km": 15.1,
+  "base_weight": 3,
+  "weight": 2.1,
+  "category": "выставка",
+  "source": "crocus_expo",
+  "url": "https://expoafisha.ru/ploshchadki/crocus-expo/raspisanie/",
+  "detail": "Резервная афиша ЭкспоАфиша · залов не указано"
  }
 ]
