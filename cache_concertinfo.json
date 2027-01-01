@@ -154,20 +154,6 @@
   "detail": "Лукойл Арена"
  },
  {
-  "id": "f1e4865697",
-  "title": "Главная Metal Ёлка страны",
-  "start": "2026-12-31",
-  "end": "2026-12-31",
-  "venue": "VK Stadium",
-  "km": 7.3,
-  "base_weight": 2,
-  "weight": 2.0,
-  "category": "концерт/шоу",
-  "source": "concertinfo",
-  "url": "https://concertinfo.ru/gig/40529/",
-  "detail": "VK Stadium"
- },
- {
   "id": "800ecfa5e1",
   "title": "КняZz",
   "start": "2027-01-30",

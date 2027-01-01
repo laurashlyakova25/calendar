@@ -28,6 +28,34 @@
   "detail": "ВДНХ ЭКСПО"
  },
  {
+  "id": "b853499a72",
+  "title": "Международная выставка упаковочных решений для пищевой и непищевой промышленности UPAKEXPO",
+  "start": "2027-01-26",
+  "end": "2027-01-29",
+  "venue": "ВДНХ",
+  "km": 7.1,
+  "base_weight": 2,
+  "weight": 2.0,
+  "category": "выставка/форум",
+  "source": "vdnh_expo",
+  "url": "https://expo.vdnh.ru/events/54",
+  "detail": "ВДНХ ЭКСПО"
+ },
+ {
+  "id": "ea6ee95636",
+  "title": "Международная выставка технологий переработки и утилизации отходов RECYCLING SOLUTIONS",
+  "start": "2027-01-26",
+  "end": "2027-01-29",
+  "venue": "ВДНХ",
+  "km": 7.1,
+  "base_weight": 2,
+  "weight": 2.0,
+  "category": "выставка/форум",
+  "source": "vdnh_expo",
+  "url": "https://expo.vdnh.ru/events/55",
+  "detail": "ВДНХ ЭКСПО"
+ },
+ {
   "id": "fd716fe61d",
   "title": "CPM — Collection Première Moscow — Международная специализированная выставка индустрии моды",
   "start": "2027-02-23",
@@ -81,34 +109,6 @@
   "category": "выставка/форум",
   "source": "vdnh_expo",
   "url": "https://expo.vdnh.ru/events/45",
-  "detail": "ВДНХ ЭКСПО"
- },
- {
-  "id": "2ba363bbf7",
-  "title": "Международная специализированная выставка реабилитационных технологий ИНТЕГРАЦИЯ",
-  "start": "2027-04-20",
-  "end": "2027-04-22",
-  "venue": "ВДНХ",
-  "km": 7.1,
-  "base_weight": 2,
-  "weight": 2.0,
-  "category": "выставка/форум",
-  "source": "vdnh_expo",
-  "url": "https://expo.vdnh.ru/events/42",
-  "detail": "ВДНХ ЭКСПО"
- },
- {
-  "id": "9b07c27c23",
-  "title": "Ювелирная выставка «JUNWEX Новый Русский Стиль»",
-  "start": "2027-05-26",
-  "end": "2027-05-30",
-  "venue": "ВДНХ",
-  "km": 7.1,
-  "base_weight": 2,
-  "weight": 2.0,
-  "category": "выставка/форум",
-  "source": "vdnh_expo",
-  "url": "https://expo.vdnh.ru/events/38",
   "detail": "ВДНХ ЭКСПО"
  }
 ]
