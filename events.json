@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:59",
+ "generated_at": "2027-01-02T13:16",
  "hotel": {
   "name": "Chekhoff Hotel Moscow",
   "metro": "Пушкинская",
@@ -43,36 +43,6 @@
  },
  "events": [
   {
-   "id": "bfd0111636",
-   "title": "Государственный праздник",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "venue": "",
-   "km": null,
-   "base_weight": 3,
-   "weight": 3.0,
-   "category": "праздник",
-   "source": "holidays",
-   "url": "",
-   "detail": "",
-   "per_day": true
-  },
-  {
-   "id": "0fdc4af3f1",
-   "title": "Длинные выходные (10 дн.)",
-   "start": "2027-01-01",
-   "end": "2027-01-10",
-   "venue": "",
-   "km": null,
-   "base_weight": 2,
-   "weight": 2.0,
-   "category": "выходные",
-   "source": "holidays",
-   "url": "",
-   "detail": "",
-   "per_day": true
-  },
-  {
    "id": "3ae8fc4347",
    "title": "Государственный праздник",
    "start": "2027-01-02",
@@ -82,6 +52,21 @@
    "base_weight": 3,
    "weight": 3.0,
    "category": "праздник",
+   "source": "holidays",
+   "url": "",
+   "detail": "",
+   "per_day": true
+  },
+  {
+   "id": "eca521d6b8",
+   "title": "Длинные выходные (10 дн.)",
+   "start": "2027-01-02",
+   "end": "2027-01-10",
+   "venue": "",
+   "km": null,
+   "base_weight": 2,
+   "weight": 2.0,
+   "category": "выходные",
    "source": "holidays",
    "url": "",
    "detail": "",
@@ -2590,26 +2575,18 @@
   }
  ],
  "days": {
-  "2027-01-01": {
-   "score": 5.0,
-   "events": [
-    "bfd0111636",
-    "0fdc4af3f1"
-   ],
-   "level": "medium"
-  },
   "2027-01-02": {
    "score": 5.0,
    "events": [
-    "0fdc4af3f1",
-    "3ae8fc4347"
+    "3ae8fc4347",
+    "eca521d6b8"
    ],
    "level": "medium"
   },
   "2027-01-03": {
    "score": 5.0,
    "events": [
-    "0fdc4af3f1",
+    "eca521d6b8",
     "bd54c3554f"
    ],
    "level": "medium"
@@ -2617,7 +2594,7 @@
   "2027-01-04": {
    "score": 5.0,
    "events": [
-    "0fdc4af3f1",
+    "eca521d6b8",
     "42a4c6dcdc"
    ],
    "level": "medium"
@@ -2625,7 +2602,7 @@
   "2027-01-05": {
    "score": 5.0,
    "events": [
-    "0fdc4af3f1",
+    "eca521d6b8",
     "d38ac4417c"
    ],
    "level": "medium"
@@ -2633,7 +2610,7 @@
   "2027-01-06": {
    "score": 5.0,
    "events": [
-    "0fdc4af3f1",
+    "eca521d6b8",
     "d9a2436634"
    ],
    "level": "medium"
@@ -2641,7 +2618,7 @@
   "2027-01-07": {
    "score": 5.0,
    "events": [
-    "0fdc4af3f1",
+    "eca521d6b8",
     "9441908f86"
    ],
    "level": "medium"
@@ -2649,7 +2626,7 @@
   "2027-01-08": {
    "score": 5.0,
    "events": [
-    "0fdc4af3f1",
+    "eca521d6b8",
     "45c601bf43"
    ],
    "level": "medium"
@@ -2657,14 +2634,14 @@
   "2027-01-09": {
    "score": 2.0,
    "events": [
-    "0fdc4af3f1"
+    "eca521d6b8"
    ],
    "level": "low"
   },
   "2027-01-10": {
    "score": 2.0,
    "events": [
-    "0fdc4af3f1"
+    "eca521d6b8"
    ],
    "level": "low"
   },
@@ -4843,6 +4820,11 @@
    "level": "low"
   },
   "2028-02-05": {
+   "score": 1.0,
+   "events": [],
+   "level": "low"
+  },
+  "2028-02-06": {
    "score": 1.0,
    "events": [],
    "level": "low"
